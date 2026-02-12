@@ -1,0 +1,103 @@
+fontface{
+    font-family: 'Karla';
+    src: url(./Fonts/karla-v33-latin-regular.woff2);
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap; /*Prevents invisible font when loading*/
+}
+
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #1C1C1C;
+    color: aliceblue;
+    justify-items: center;
+}
+
+/*main container*/
+#box-container{
+    width: 550px;
+    max-width: 600px;
+    height: auto;
+    background-color: #1F2937;
+    padding: 10px 20px ;
+    margin-top: 40px;
+}
+/*main container*/
+
+/*text and headings*/
+.app-name, .line-break, .tag-line, #generatepass-btn, #copypass-btn{
+    font-family:'Karla', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.line-break{
+    color: #4ADF86;
+    margin-top: -35px;
+}
+
+.tag-line{
+    margin-top: -10px;
+}
+
+/*text and headings end*/
+
+
+/*genarte pass and copy pass btns*/
+
+#generatepass-btn, #copypass-btn{
+    padding: 4px 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.75rem;
+    color: aliceblue;
+
+}
+
+#generatepass-btn{
+    margin-right: 7px;
+    background-color: #0284C7;
+}
+
+#copypass-btn{
+    margin-left: 7px;
+    background-color: #065F46;
+}
+/*genarte pass and copy pass btns end*/
+
+
+/*Passwords area START*/
+#password-container{
+    display: flex;
+    flex-direction: row;   
+}
+
+
+.firstpass-space, .secondpass-space{
+    min-width: 50px;
+    width: fit-content;
+    padding: 10px 20px;
+    margin: 10px 10px;
+    background-color: #273549;
+    font-weight: bold;
+    color: #0284C7;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

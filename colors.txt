@@ -1,0 +1,3 @@
+green => 4ADF86
+generate btn => 0284C7
+copy btn => 065F46
