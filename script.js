@@ -13,6 +13,12 @@ const secondpassSpace = document.getElementById("secondpass-space")
 const firstPassword = ""
 const secondPassword = ""
 
+//function for *for loop & *random num generator 
+function passwordGenerator(){
+
+}
+
+//Generate password btn
 function generatePassword(){
     passwordGen()
 }
